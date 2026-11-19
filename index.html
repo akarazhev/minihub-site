@@ -28,9 +28,11 @@
   <header>
     <h1>MiniHub</h1>
     <p class="lede">Published work: a demo, surveys and fixes in other people&rsquo;s code, each with the code and data behind it.</p>
-    <p class="byline">Published by Andrey Karazhev. I work on data integration, migration and data quality;
-    19 years of backend and data systems.
-    <a href="https://github.com/akarazhev">github.com/akarazhev</a></p>
+    <p class="byline">Published by Andrey Karazhev, software engineer and technical leader: 19 years in backend systems,
+    software architecture, data integration, migration and data quality. I lead a team of five engineers.</p>
+    <p class="byline">I work in Java, Python, SQL and Go. Most of my work sits where systems exchange data:
+    integrations, migrations, distributed systems, and the reconciliation that shows whether the numbers on both
+    sides still match. <a href="https://github.com/akarazhev">github.com/akarazhev</a></p>
   </header>
 
   <section>
@@ -83,6 +85,11 @@
   <section>
     <h2>Fixes and diagnoses</h2>
     <p>I read unfamiliar code until I can name the mechanism, and add a test where I can.</p>
+    <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5501">
+      <h3>History windows a data catalog can trust</h3>
+      <p>OKX history requests in NautilusTrader now say whether the exchange returned the whole window, so a data catalog stores only complete ones. 15 commits, merged after review.</p>
+      <span class="project-url">nautechsystems/nautilus_trader#5501</span>
+    </a>
     <a class="project" href="https://github.com/nats-io/nats-server/pull/8671">
       <h3>MQTT delivery that stopped after a reload</h3>
       <p>A config reload quietly stopped MQTT delivery. Merged less than two hours after the PR was opened.</p>
