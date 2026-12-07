@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MiniHub — published work: surveys, diagnoses and the data behind them</title>
-<meta name="description" content="Published work by Andrey Karazhev: surveys of how data fails between systems, diagnoses in other people&#39;s code, and small analytics products. Each piece ships with the code that produced it and the data it ran on.">
+<title>MiniHub | Data integration, migration and payment reconciliation</title>
+<meta name="description" content="Remote project work for integration teams. Andrey Karazhev traces discrepancies between systems and builds checks for migrations and payment reconciliation.">
 <link rel="canonical" href="https://minihub.app/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MiniHub">
 <meta property="og:url" content="https://minihub.app/">
-<meta property="og:title" content="MiniHub — published work: surveys, diagnoses and the data behind them">
-<meta property="og:description" content="Published work by Andrey Karazhev: surveys of how data fails between systems, diagnoses in other people&#39;s code, and small analytics products. Each piece ships with the code that produced it and the data it ran on.">
+<meta property="og:title" content="MiniHub | Data integration, migration and payment reconciliation">
+<meta property="og:description" content="Remote project work for integration teams. Andrey Karazhev traces discrepancies between systems and builds checks for migrations and payment reconciliation.">
 <meta property="og:image" content="https://minihub.app/og-image.jpg">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1254">
 <meta property="og:image:alt" content="MiniHub — published work: surveys, diagnoses and the data behind them. A reconciliation of two systems with a mismatch, a missing record and a duplicate.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://minihub.app/og-image.jpg">
-<meta name="twitter:title" content="MiniHub — published work: surveys, diagnoses and the data behind them">
-<meta name="twitter:description" content="Published work by Andrey Karazhev: surveys of how data fails between systems, diagnoses in other people&#39;s code, and small analytics products. Each piece ships with the code that produced it and the data it ran on.">
+<meta name="twitter:title" content="MiniHub | Data integration, migration and payment reconciliation">
+<meta name="twitter:description" content="Remote project work for integration teams. Andrey Karazhev traces discrepancies between systems and builds checks for migrations and payment reconciliation.">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -27,64 +27,42 @@
 
   <header>
     <h1>MiniHub</h1>
-    <p class="lede">Published work: a demo, surveys and fixes in other people&rsquo;s code, each with the code and data behind it.</p>
-    <p class="byline">Published by Andrey Karazhev, software engineer and technical leader: 19 years in backend systems,
-    software architecture, data integration, migration and data quality. I lead a team of five engineers.</p>
-    <p class="byline">I work in Java, Python, SQL and Go. Most of my work sits where systems exchange data:
-    integrations, migrations, distributed systems, and the reconciliation that shows whether the numbers on both
-    sides still match. <a href="https://github.com/akarazhev">github.com/akarazhev</a></p>
+    <p class="lede">I trace missing records after data migrations and reconcile payouts with bank deposits.</p>
+    <p class="byline">I’m Andrey Karazhev. I work remotely with clients and as a subcontractor to systems integrators. I find the affected records, explain what happened and give your team a check it can run after the next load.</p>
+    <p class="byline">To discuss a project, <a href="mailto:hello@minihub.app">email me</a> with the two systems involved and one example of what you expected to match.</p>
   </header>
 
   <section>
-    <h2>Live</h2>
-    <a class="project" href="https://bitcoinriskbrief.minihub.app">
-      <h3>Bitcoin Risk Brief</h3>
-      <p>Bitcoin risk analytics and research signal for market context, not financial advice.</p>
-      <span class="project-url">bitcoinriskbrief.minihub.app</span>
+    <h2>Project examples</h2>
+    <a class="project" href="https://reconciliation.minihub.app/stripe/">
+      <h3>From a Stripe payout to the bank statement</h3>
+      <p>A fictional shop’s September books and bank deposits differ by €3,496.99. One Stripe payout of €3,347.78 reached the bank in October. The report traces the remaining difference to individual transactions.</p>
+      <span class="project-url">View the reconciliation</span>
     </a>
-    <a class="project" href="https://reconciliation.minihub.app">
-      <h3>Money reconciliation demo</h3>
-      <p>Ledger, platform payouts and bank reconciled to the cent for three made-up companies (EU web shop · Stripe, Ozon, Wildberries): every discrepancy found by SQL, with its cause and amount. The Stripe shop also closes a second month.</p>
-      <span class="project-url">reconciliation.minihub.app</span>
-    </a>
-  </section>
-
-  <section>
-    <h2>Research</h2>
-    <a class="project" href="https://github.com/akarazhev/dao-funding-survey">
-      <h3>What DAOs actually fund</h3>
-      <p>93 funding proposals across 29 governance forums: what gets funded, for how much and through which channel.</p>
-      <span class="project-url">github.com/akarazhev/dao-funding-survey</span>
-    </a>
-    <a class="project" href="https://github.com/akarazhev/price-feed-failure-survey">
-      <h3>Who notices when a price feed goes wrong</h3>
-      <p>1,163 commits across 48 crypto organisations; a hand check found that about one in six is a real repair.</p>
-      <span class="project-url">github.com/akarazhev/price-feed-failure-survey</span>
-    </a>
-  </section>
-
-  <section>
-    <h2>Writing</h2>
-    <a class="project" href="https://dev.to/akarazhev/stripe-reconciliation-carrying-september-into-october-2743">
-      <h3>Stripe reconciliation: carrying September into October</h3>
-      <p>The same shop a month later: what is still open on 31 October comes from September&rsquo;s unfixed errors, a refund at a new rate and a dispute won.</p>
-      <span class="project-url">dev.to/akarazhev</span>
-    </a>
-    <a class="project" href="https://dev.to/akarazhev/why-stripe-payouts-dont-match-your-books-3aoa">
-      <h3>Why Stripe payouts don&rsquo;t match your books</h3>
-      <p>A made-up Stripe month walked from the ledger to the bank: a &euro;3,496.99 gap, 96% of it one payout that crossed month-end.</p>
-      <span class="project-url">dev.to/akarazhev</span>
-    </a>
-    <a class="project" href="https://dev.to/akarazhev/why-a-numaflow-watermark-wouldnt-move-287m">
-      <h3>A watermark that wouldn&rsquo;t move</h3>
-      <p>The numaflow case below, step by step: following a clean-up condition through the code and checking it with a test.</p>
-      <span class="project-url">dev.to/akarazhev</span>
+    <a class="project" href="https://reconciliation.minihub.app/migration/">
+      <h3>Checking a billing migration</h3>
+      <p>In a fictional billing migration, the invoice counts match but 40 amounts lose decimal places. Seven payments go missing at batch boundaries. The SQL report identifies the affected rows.</p>
+      <span class="project-url">View the migration report</span>
     </a>
   </section>
 
   <section>
     <h2>Fixes and diagnoses</h2>
-    <p>I read unfamiliar code until I can name the mechanism, and add a test where I can.</p>
+    <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5723">
+      <h3>Partial market history from Interactive Brokers</h3>
+      <p>I updated the NautilusTrader adapter so a failed historical request can report which rows it already fetched. The project merged the change and its regression tests.</p>
+      <span class="project-url">NautilusTrader #5723</span>
+    </a>
+    <a class="project" href="https://github.com/Dolibarr/dolibarr/pull/43954#discussion_r4812851584">
+      <h3>Why ERP records disappeared after a migration</h3>
+      <p>An event appeared in the calendar but was missing from the bill of materials. I traced it to two forms saving different event types and tested a change that showed both kinds of record.</p>
+      <span class="project-url">Dolibarr review and test results</span>
+    </a>
+    <a class="project" href="https://github.com/apache/seatunnel/pull/13917">
+      <h3>Checking that a search index actually received the data</h3>
+      <p>Meilisearch can accept a batch and fail to index it later. I wrote a connector for Apache SeaTunnel that checks the indexing result and tested recovery after an interrupted write.</p>
+      <span class="project-url">SeaTunnel connector and recovery tests</span>
+    </a>
     <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5501">
       <h3>History windows a data catalog can trust</h3>
       <p>OKX history requests in NautilusTrader now say whether the exchange returned the whole window, so a data catalog stores only complete ones. 15 commits, merged after review.</p>
@@ -154,8 +132,51 @@
   </section>
 
   <section>
+    <h2>Research</h2>
+    <a class="project" href="https://bitcoinriskbrief.minihub.app">
+      <h3>Bitcoin Risk Brief</h3>
+      <p>Bitcoin risk analytics and research signal for market context, not financial advice.</p>
+      <span class="project-url">bitcoinriskbrief.minihub.app</span>
+    </a>
+    <a class="project" href="https://github.com/akarazhev/dao-funding-survey">
+      <h3>What DAOs actually fund</h3>
+      <p>93 funding proposals across 29 governance forums: what gets funded, for how much and through which channel.</p>
+      <span class="project-url">github.com/akarazhev/dao-funding-survey</span>
+    </a>
+    <a class="project" href="https://github.com/akarazhev/price-feed-failure-survey">
+      <h3>Who notices when a price feed goes wrong</h3>
+      <p>1,163 commits across 48 crypto organisations; a hand check found that about one in six is a real repair.</p>
+      <span class="project-url">github.com/akarazhev/price-feed-failure-survey</span>
+    </a>
+  </section>
+
+  <section>
+    <h2>Writing</h2>
+    <a class="project" href="https://www.linkedin.com/pulse/extra-record-id-create-before-signing-off-erp-andrey-karazhev-1e7pf">
+      <h3>The extra record I'd create before signing off an ERP migration</h3>
+      <p>Four events survived the test migration. A fifth, entered from the planner’s usual screen, was missing from the card. I describe the check that caught it.</p>
+      <span class="project-url">Read the article on LinkedIn</span>
+    </a>
+    <a class="project" href="https://dev.to/akarazhev/stripe-reconciliation-carrying-september-into-october-2743">
+      <h3>Stripe reconciliation: carrying September into October</h3>
+      <p>The same shop a month later: what is still open on 31 October comes from September&rsquo;s unfixed errors, a refund at a new rate and a dispute won.</p>
+      <span class="project-url">dev.to/akarazhev</span>
+    </a>
+    <a class="project" href="https://dev.to/akarazhev/why-stripe-payouts-dont-match-your-books-3aoa">
+      <h3>Why Stripe payouts don&rsquo;t match your books</h3>
+      <p>A made-up Stripe month walked from the ledger to the bank: a &euro;3,496.99 gap, 96% of it one payout that crossed month-end.</p>
+      <span class="project-url">dev.to/akarazhev</span>
+    </a>
+    <a class="project" href="https://dev.to/akarazhev/why-a-numaflow-watermark-wouldnt-move-287m">
+      <h3>A watermark that wouldn&rsquo;t move</h3>
+      <p>I followed a clean-up condition through the Numaflow code and wrote a test to find out why a watermark stopped moving.</p>
+      <span class="project-url">dev.to/akarazhev</span>
+    </a>
+  </section>
+
+  <section>
     <h2>Contact</h2>
-    <p><a href="mailto:hello@minihub.app">hello@minihub.app</a></p>
+    <p><a href="mailto:hello@minihub.app">hello@minihub.app</a> · <a href="https://github.com/akarazhev">GitHub</a> · <a href="https://akarazhev.github.io/">About Andrey</a></p>
   </section>
 
 </main>

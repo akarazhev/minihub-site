@@ -20,13 +20,11 @@ Cloudflare Workers static assets, connected to this repository. A push to
 
 **Only list what works right now.**
 
-The `Live` section contains running products. It does not contain plans,
-roadmaps, or anything labelled "coming soon". If a product is not
-reachable at a URL today, it does not appear on this page.
+Project examples link directly to working demos or reports. Contributions link to the PR, test or published investigation. Research links to the data or the published tool.
 
 ## Adding a project
 
-Copy the existing block inside the `Live` section of `index.html`:
+Copy a card from the relevant section of `index.html`:
 
 ```html
 <a class="project" href="https://example.minihub.app">
@@ -36,13 +34,12 @@ Copy the existing block inside the `Live` section of `index.html`:
 </a>
 ```
 
-Take the description from the product's own `meta description` rather than
-writing a new one, so there is a single source of truth.
+Describe the result shown at the linked destination. Identify fictional demo data in the card.
 
 ## Design notes
 
 The page is read by people who spend their day reading dense financial
 documents. It is set as a document, not as a startup landing page: system
-fonts, one accent colour, no animation, no hero image, no calls to action.
+fonts and one accent colour. The introduction includes the project contact email.
 
 Content must be present in the server response. No client-side rendering.
