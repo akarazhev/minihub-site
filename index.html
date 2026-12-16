@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MiniHub | Data integration, migration and payment reconciliation</title>
-<meta name="description" content="Remote project work for integration teams. Andrey Karazhev traces discrepancies between systems and builds checks for migrations and payment reconciliation.">
+<title>MiniHub | Data integration, migration and ongoing support</title>
+<meta name="description" content="Andrey Karazhev builds and maintains backend services and data integrations. Remote, part-time engineering and technical leadership for product teams and systems integrators.">
 <link rel="canonical" href="https://minihub.app/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MiniHub">
 <meta property="og:url" content="https://minihub.app/">
-<meta property="og:title" content="MiniHub | Data integration, migration and payment reconciliation">
-<meta property="og:description" content="Remote project work for integration teams. Andrey Karazhev traces discrepancies between systems and builds checks for migrations and payment reconciliation.">
+<meta property="og:title" content="MiniHub | Data integration, migration and ongoing support">
+<meta property="og:description" content="Andrey Karazhev builds and maintains backend services and data integrations. Remote, part-time engineering and technical leadership for product teams and systems integrators.">
 <meta property="og:image" content="https://minihub.app/og-image.jpg">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1254">
 <meta property="og:image:alt" content="MiniHub — published work: surveys, diagnoses and the data behind them. A reconciliation of two systems with a mismatch, a missing record and a duplicate.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://minihub.app/og-image.jpg">
-<meta name="twitter:title" content="MiniHub | Data integration, migration and payment reconciliation">
-<meta name="twitter:description" content="Remote project work for integration teams. Andrey Karazhev traces discrepancies between systems and builds checks for migrations and payment reconciliation.">
+<meta name="twitter:title" content="MiniHub | Data integration, migration and ongoing support">
+<meta name="twitter:description" content="Andrey Karazhev builds and maintains backend services and data integrations. Remote, part-time engineering and technical leadership for product teams and systems integrators.">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -27,9 +27,10 @@
 
   <header>
     <h1>MiniHub</h1>
-    <p class="lede">I trace missing records after data migrations and reconcile payouts with bank deposits.</p>
-    <p class="byline">I’m Andrey Karazhev. I work remotely with clients and as a subcontractor to systems integrators. I find the affected records, explain what happened and give your team a check it can run after the next load.</p>
-    <p class="byline">To discuss a project, <a href="mailto:hello@minihub.app">email me</a> with the two systems involved and one example of what you expected to match.</p>
+    <p class="lede">I build data integrations and keep them running after launch.</p>
+    <p class="byline">I'm Andrey Karazhev. I lead integration projects and develop backend services, API connectors and streaming pipelines.</p>
+    <p class="byline">When your payment provider changes its API, I update the connector and replay any missed payment events. Then I check the payouts against your bank statement.</p>
+    <p class="byline">I work remotely with product teams and as a subcontractor to systems integrators. <a href="mailto:hello@minihub.app">Email&nbsp;me</a> about ongoing part-time support or a specific project.</p>
   </header>
 
   <section>
@@ -43,6 +44,11 @@
       <h3>Checking a billing migration</h3>
       <p>In a fictional billing migration, the invoice counts match but 40 amounts lose decimal places. Seven payments go missing at batch boundaries. The SQL report identifies the affected rows.</p>
       <span class="project-url">View the migration report</span>
+    </a>
+    <a class="project" href="https://reconciliation.minihub.app/stripe/fx/">
+      <h3>How a $122.40 sale ends up as both €100 and €102</h3>
+      <p>A fictional shop records €2 more than the payment processor. Change the booking date to see when the exchange rate explains the difference and when the sale needs review.</p>
+      <span class="project-url">Try three booking dates</span>
     </a>
   </section>
 
@@ -61,7 +67,7 @@
     <a class="project" href="https://github.com/apache/seatunnel/pull/13917">
       <h3>Checking that a search index actually received the data</h3>
       <p>Meilisearch can accept a batch and fail to index it later. I wrote a connector for Apache SeaTunnel that checks the indexing result and tested recovery after an interrupted write.</p>
-      <span class="project-url">SeaTunnel connector and recovery tests</span>
+      <span class="project-url">Apache SeaTunnel #13917 · Open pull request</span>
     </a>
     <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5501">
       <h3>History windows a data catalog can trust</h3>
