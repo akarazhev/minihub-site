@@ -3,47 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MiniHub | Data integration, migration and ongoing support</title>
-<meta name="description" content="Andrey Karazhev builds and maintains backend services and data integrations. Remote, part-time engineering and technical leadership for product teams and systems integrators.">
+<title>MiniHub | Backend engineering, data platforms and technical leadership</title>
+<meta name="description" content="Andrey Karazhev leads a team of five engineers and designs data platforms. Remote project work and long-term support for product teams and systems integrators.">
 <link rel="canonical" href="https://minihub.app/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MiniHub">
 <meta property="og:url" content="https://minihub.app/">
-<meta property="og:title" content="MiniHub | Data integration, migration and ongoing support">
-<meta property="og:description" content="Andrey Karazhev builds and maintains backend services and data integrations. Remote, part-time engineering and technical leadership for product teams and systems integrators.">
+<meta property="og:title" content="MiniHub | Backend engineering, data platforms and technical leadership">
+<meta property="og:description" content="Andrey Karazhev leads a team of five engineers and designs data platforms. Remote project work and long-term support for product teams and systems integrators.">
 <meta property="og:image" content="https://minihub.app/og-image.jpg">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1254">
-<meta property="og:image:alt" content="MiniHub — published work: surveys, diagnoses and the data behind them. A reconciliation of two systems with a mismatch, a missing record and a duplicate.">
+<meta property="og:image:alt" content="MiniHub by Andrey Karazhev. Backend systems and data platforms. Engineering leadership.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://minihub.app/og-image.jpg">
-<meta name="twitter:title" content="MiniHub | Data integration, migration and ongoing support">
-<meta name="twitter:description" content="Andrey Karazhev builds and maintains backend services and data integrations. Remote, part-time engineering and technical leadership for product teams and systems integrators.">
+<meta name="twitter:image:alt" content="MiniHub by Andrey Karazhev. Backend systems and data platforms. Engineering leadership.">
+<meta name="twitter:title" content="MiniHub | Backend engineering, data platforms and technical leadership">
+<meta name="twitter:description" content="Andrey Karazhev leads a team of five engineers and designs data platforms. Remote project work and long-term support for product teams and systems integrators.">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <main>
 
   <header>
-    <h1>MiniHub</h1>
-    <p class="lede">I build data integrations and keep them running after launch.</p>
-    <p class="byline">I'm Andrey Karazhev. I lead integration projects and develop backend services, API connectors and streaming pipelines.</p>
-    <p class="byline">When your payment provider changes its API, I update the connector and replay any missed payment events. Then I check the payouts against your bank statement.</p>
-    <p class="byline">I work remotely with product teams and as a subcontractor to systems integrators. <a href="mailto:hello@minihub.app">Email&nbsp;me</a> about ongoing part-time support or a specific project.</p>
+    <p class="brand"><img src="/favicon.svg" alt="" width="24" height="24"> MiniHub</p>
+    <h1>Backend systems and data platforms</h1>
+    <p class="lede">I'm Andrey Karazhev. I lead a team of five engineers. I designed our data platform to help teams allocate infrastructure costs and spot performance problems early.</p>
+    <p>I work remotely with product teams and as a subcontractor to systems integrators. I can build a new service with your team or lead a migration. I also maintain integrations after launch.</p>
+    <p><a href="mailto:hello@minihub.app">Email&nbsp;me</a> about a project or ongoing part&#8209;time&nbsp;work.</p>
   </header>
 
-  <section>
-    <h2>Project examples</h2>
-    <a class="project" href="https://reconciliation.minihub.app/stripe/">
-      <h3>From a Stripe payout to the bank statement</h3>
-      <p>A fictional shop’s September books and bank deposits differ by €3,496.99. One Stripe payout of €3,347.78 reached the bank in October. The report traces the remaining difference to individual transactions.</p>
-      <span class="project-url">View the reconciliation</span>
+  <nav aria-label="Work by topic">
+    <a href="#platforms">Data platforms</a>
+    <a href="#messaging">Distributed systems</a>
+    <a href="#enterprise">ERP and migrations</a>
+    <a href="#trading">Trading systems</a>
+    <a href="#payments">Payments</a>
+    <a href="#leadership">Team leadership</a>
+    <a href="#research">Research</a>
+    <a href="#writing">Writing</a>
+  </nav>
+
+  <section id="platforms">
+    <h2>Data platforms</h2>
+    <p>I design data pipelines and write backend services in Java, Python and Go. I use SQL to check what changed after a migration or a failed load.</p>
+    <a class="project" href="https://github.com/apache/airflow/pull/75425">
+      <h3>When an Airflow task skipped the final commit</h3>
+      <p>Setting session parameters could leave a Snowflake transaction uncommitted. I fixed the way Airflow passes those parameters to the connector and added a regression test.</p>
+      <span class="project-url">Apache Airflow #75425 · Merged</span>
     </a>
+    <a class="project" href="https://github.com/apache/seatunnel/pull/13917">
+      <h3>Did the documents reach the search index?</h3>
+      <p>Meilisearch can accept a batch and fail to index it later. I wrote a connector for Apache SeaTunnel that checks the indexing result and tested recovery after an interrupted write.</p>
+      <span class="project-url">Apache SeaTunnel #13917 · Open pull request</span>
+    </a>
+    <a class="project" href="https://github.com/numaproj/numaflow/issues/3645">
+      <h3>A pipeline that kept running while its output fell behind</h3>
+      <p>I reproduced the delay in Numaflow by sending a message every ten seconds. The team kept the design and merged my explanation of when the window closes.</p>
+      <span class="project-url">Numaflow #3645 · Investigation and documentation</span>
+    </a>
+    <a class="project" href="https://github.com/dbt-labs/dbt/issues/16807#issuecomment-6289878718">
+      <h3>Which tests did dbt leave out?</h3>
+      <p>A test that read a seed outside the selection could disappear from a dbt run. I traced the problem to how dbt checks the inputs to each test.</p>
+      <span class="project-url">dbt #16807 · Investigation and proposed fix</span>
+    </a>
+  </section>
+
+  <section id="messaging">
+    <h2>Distributed systems</h2>
+    <a class="project" href="https://github.com/nats-io/nats-server/pull/8671">
+      <h3>Why some MQTT clients stopped receiving messages</h3>
+      <p>After a configuration reload, existing connections could stop receiving messages while new ones worked. I fixed how NATS Server applies the default limit on unacknowledged messages.</p>
+      <span class="project-url">NATS Server #8671 · Merged</span>
+    </a>
+    <a class="project" href="https://github.com/nats-io/nats-server/pull/8691">
+      <h3>Reporting a stalled stream restore</h3>
+      <p>NATS Server could report a failure while the restore was still running. I changed it to wait for the restore to finish and notify operators of the failure.</p>
+      <span class="project-url">NATS Server #8691 · Merged</span>
+    </a>
+    <a class="project" href="https://github.com/nats-io/nats-server/issues/8607">
+      <h3>Why adding a stream source scanned the entire history</h3>
+      <p>I checked which messages the server scans when a team sets a start time for a new source.</p>
+      <span class="project-url">NATS Server #8607 · Investigation</span>
+    </a>
+  </section>
+
+  <section id="enterprise">
+    <h2>ERP and data migrations</h2>
     <a class="project" href="https://reconciliation.minihub.app/migration/">
       <h3>Checking a billing migration</h3>
       <p>In a fictional billing migration, the invoice counts match but 40 amounts lose decimal places. Seven payments go missing at batch boundaries. The SQL report identifies the affected rows.</p>
       <span class="project-url">View the migration report</span>
+    </a>
+    <a class="project" href="https://github.com/Dolibarr/dolibarr/pull/43954#discussion_r4812851584">
+      <h3>Why a planner's update was missing from an ERP screen</h3>
+      <p>An event appeared in the calendar but was missing from the bill of materials. I traced it to two forms saving different event types and tested a change that showed both kinds of record.</p>
+      <span class="project-url">Dolibarr · Review and test results</span>
+    </a>
+    <a class="project" href="https://github.com/frappe/erpnext/issues/62390">
+      <h3>Checking an asset's value against the purchase receipt</h3>
+      <p>ERPNext had stopped checking the asset value against the purchase receipt. The issue links to a branch with the fix and a test.</p>
+      <span class="project-url">ERPNext #62390 · Investigation</span>
+    </a>
+    <a class="project" href="https://github.com/OCA/queue/issues/996">
+      <h3>An Odoo job that lost the name of its task</h3>
+      <p>I fixed how the job queue remembers which method to run and added three tests.</p>
+      <span class="project-url">Odoo Community Association · Fix merged in #998</span>
+    </a>
+    <a class="project" href="https://github.com/OCA/edi/issues/1423#issuecomment-5995142801">
+      <h3>Missing amounts in a PDF invoice import</h3>
+      <p>I used Odoo's own sample invoices to check which amounts disappeared during import.</p>
+      <span class="project-url">Odoo Community Association · Test results</span>
+    </a>
+    <a class="project" href="https://github.com/akretion/factur-x/pull/96">
+      <h3>An e-invoice check that raised the wrong error</h3>
+      <p>I corrected the exception raised for Belgian e-invoices. The fix shipped in factur-x 7.7.</p>
+      <span class="project-url">factur-x #96 · Merged</span>
+    </a>
+    <a class="badge" href="https://github.com/OCA/queue/pull/998"><img src="/oca-contributor.png" alt="OCA Contributor" width="120" height="59"></a>
+  </section>
+
+  <section id="trading">
+    <h2>Trading systems and market data</h2>
+    <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5723">
+      <h3>What if only half the price history arrives?</h3>
+      <p>If a download stops midway, the Interactive Brokers adapter can now report the error and keep the prices it already received. I made that change in NautilusTrader.</p>
+      <span class="project-url">NautilusTrader #5723 · Merged</span>
+    </a>
+    <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5501">
+      <h3>Which market data can the catalog reuse?</h3>
+      <p>I updated the OKX adapter to distinguish complete time ranges from partial downloads. The catalog can now store the complete ranges for later use.</p>
+      <span class="project-url">NautilusTrader #5501 · Merged</span>
+    </a>
+    <a class="project" href="https://github.com/ccxt/ccxt/issues/26773">
+      <h3>Why a balance update never reached the subscriber</h3>
+      <p>I traced the missing update to a merge that returned a new object. The subscriber was still watching the original.</p>
+      <span class="project-url">CCXT #26773 · Investigation</span>
+    </a>
+    <a class="project" href="https://github.com/QuantConnect/Lean/issues/9790">
+      <h3>Which messages came from other threads?</h3>
+      <p>I checked eight places where QuantConnect LEAN sends messages. Three could send from outside the result thread.</p>
+      <span class="project-url">QuantConnect LEAN #9790 · Investigation</span>
+    </a>
+  </section>
+
+  <section id="payments">
+    <h2>Payments and reconciliation</h2>
+    <p>When a payment provider changes its API, I can update the connector, replay missed payment events and check payouts against your bank statement.</p>
+    <a class="project" href="https://reconciliation.minihub.app/stripe/">
+      <h3>From a Stripe payout to the bank statement</h3>
+      <p>A fictional shop's September books and bank deposits differ by €3,496.99. One Stripe payout of €3,347.78 reached the bank in October. The report traces the remaining difference to individual transactions.</p>
+      <span class="project-url">View the reconciliation</span>
     </a>
     <a class="project" href="https://reconciliation.minihub.app/stripe/fx/">
       <h3>How a $122.40 sale ends up as both €100 and €102</h3>
@@ -52,131 +163,52 @@
     </a>
   </section>
 
-  <section>
-    <h2>Fixes and diagnoses</h2>
-    <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5723">
-      <h3>Partial market history from Interactive Brokers</h3>
-      <p>I updated the NautilusTrader adapter so a failed historical request can report which rows it already fetched. The project merged the change and its regression tests.</p>
-      <span class="project-url">NautilusTrader #5723</span>
-    </a>
-    <a class="project" href="https://github.com/Dolibarr/dolibarr/pull/43954#discussion_r4812851584">
-      <h3>Why ERP records disappeared after a migration</h3>
-      <p>An event appeared in the calendar but was missing from the bill of materials. I traced it to two forms saving different event types and tested a change that showed both kinds of record.</p>
-      <span class="project-url">Dolibarr review and test results</span>
-    </a>
-    <a class="project" href="https://github.com/apache/seatunnel/pull/13917">
-      <h3>Checking that a search index actually received the data</h3>
-      <p>Meilisearch can accept a batch and fail to index it later. I wrote a connector for Apache SeaTunnel that checks the indexing result and tested recovery after an interrupted write.</p>
-      <span class="project-url">Apache SeaTunnel #13917 · Open pull request</span>
-    </a>
-    <a class="project" href="https://github.com/nautechsystems/nautilus_trader/pull/5501">
-      <h3>History windows a data catalog can trust</h3>
-      <p>OKX history requests in NautilusTrader now say whether the exchange returned the whole window, so a data catalog stores only complete ones. 15 commits, merged after review.</p>
-      <span class="project-url">nautechsystems/nautilus_trader#5501</span>
-    </a>
-    <a class="project" href="https://github.com/nats-io/nats-server/pull/8671">
-      <h3>MQTT delivery that stopped after a reload</h3>
-      <p>A config reload quietly stopped MQTT delivery. Merged less than two hours after the PR was opened.</p>
-      <span class="project-url">nats-io/nats-server#8671</span>
-    </a>
-    <a class="project" href="https://github.com/numaproj/numaflow/issues/3645">
-      <h3>A watermark that stops moving</h3>
-      <p>Why a watermark stopped moving; the team kept the design and merged my docs fix in #3660.</p>
-      <span class="project-url">numaproj/numaflow#3645</span>
-    </a>
-    <a class="project" href="https://github.com/nats-io/nats-server/pull/8691">
-      <h3>A stalled restore reported like any other failure</h3>
-      <p>A stalled stream restore now reports like other failed restores. Merged.</p>
-      <span class="project-url">nats-io/nats-server#8691</span>
-    </a>
-    <a class="project" href="https://github.com/apache/airflow/pull/75425">
-      <h3>A Snowflake transaction lost to session parameters</h3>
-      <p>The hook skipped its final commit when session parameters were set. Merged less than two hours after the PR was opened.</p>
-      <span class="project-url">apache/airflow#75425</span>
-    </a>
-    <a class="project" href="https://github.com/frappe/erpnext/issues/62390">
-      <h3>An asset that could be submitted at any value</h3>
-      <p>The check against the purchase receipt no longer worked. The fix and a test are on a branch linked in the issue.</p>
-      <span class="project-url">frappe/erpnext#62390</span>
-    </a>
-    <a class="project" href="https://github.com/dbt-labs/dbt/issues/16807#issuecomment-6289878718">
-      <h3>Tests dropped by indirect selection</h3>
-      <p>dbt&rsquo;s buildable selection left out every test that reads a seed outside the selection. A PR is open (#16819).</p>
-      <span class="project-url">dbt-labs/dbt#16807</span>
-    </a>
-    <a class="project" href="https://github.com/nats-io/nats-server/issues/8607">
-      <h3>Why adding a stream source scans everything</h3>
-      <p>What <code>opt_start_time</code> really applies to, and what bounds the scan.</p>
-      <span class="project-url">nats-io/nats-server#8607</span>
-    </a>
-    <a class="project" href="https://github.com/ccxt/ccxt/issues/26773">
-      <h3>A balance update lost, not delayed</h3>
-      <p><code>deepExtend</code> builds a new object, so the update never reaches the subscriber holding the old one.</p>
-      <span class="project-url">ccxt/ccxt#26773</span>
-    </a>
-    <a class="project" href="https://github.com/QuantConnect/Lean/issues/9790">
-      <h3>Three of eight sends off the result thread</h3>
-      <p>Counted by reading every call site rather than the one in the stack trace.</p>
-      <span class="project-url">QuantConnect/Lean#9790</span>
-    </a>
-    <a class="project" href="https://github.com/OCA/queue/issues/996">
-      <h3>A job that forgets which method it was asked to run</h3>
-      <p>Odoo jobs lost the name of the method they were asked to run. The fix and three tests were merged in #998.</p>
-      <span class="project-url">OCA/queue#996</span>
-    </a>
-    <a class="project" href="https://github.com/OCA/edi/issues/1423#issuecomment-5995142801">
-      <h3>A PDF invoice import that drops amounts</h3>
-      <p>Odoo&#39;s PDF invoice import silently dropped some amounts; checked against the module&#39;s own test invoices.</p>
-      <span class="project-url">OCA/edi#1423</span>
-    </a>
-    <a class="project" href="https://github.com/akretion/factur-x/pull/96">
-      <h3>An e-invoice check that raised the wrong error</h3>
-      <p>The wrong exception on Belgian e-invoices. Merged within about an hour, released in factur-x 7.7.</p>
-      <span class="project-url">akretion/factur-x#96</span>
-    </a>
-    <a class="badge" href="https://github.com/OCA/queue/pull/998"><img src="/oca-contributor.png" alt="OCA Contributor" width="120" height="59"></a>
+  <section id="leadership">
+    <h2>Team leadership</h2>
+    <p>I plan our work and take responsibility for delivery. One engineer I mentored now sets their own priorities and delegates work to colleagues.</p>
+    <p>I interviewed and hired engineers for the project. I used my own training programs to mentor about six people. More than 60 others used the same material to study on their own.</p>
   </section>
 
-  <section>
+  <section id="research">
     <h2>Research</h2>
     <a class="project" href="https://bitcoinriskbrief.minihub.app">
       <h3>Bitcoin Risk Brief</h3>
-      <p>Bitcoin risk analytics and research signal for market context, not financial advice.</p>
+      <p>Bitcoin market indicators and risk analysis for research. This report does not give financial advice.</p>
       <span class="project-url">bitcoinriskbrief.minihub.app</span>
     </a>
     <a class="project" href="https://github.com/akarazhev/dao-funding-survey">
       <h3>What DAOs actually fund</h3>
-      <p>93 funding proposals across 29 governance forums: what gets funded, for how much and through which channel.</p>
-      <span class="project-url">github.com/akarazhev/dao-funding-survey</span>
+      <p>I reviewed 93 funding proposals across 29 governance forums to see which projects received funding and how much they received.</p>
+      <span class="project-url">Read the survey and inspect the data</span>
     </a>
     <a class="project" href="https://github.com/akarazhev/price-feed-failure-survey">
-      <h3>Who notices when a price feed goes wrong</h3>
-      <p>1,163 commits across 48 crypto organisations; a hand check found that about one in six is a real repair.</p>
-      <span class="project-url">github.com/akarazhev/price-feed-failure-survey</span>
+      <h3>Who notices when a price feed goes wrong?</h3>
+      <p>My keyword search found 1,163 commits across 48 crypto organizations. I checked 98 of them by hand. Only 17 fixed a problem with a feed.</p>
+      <span class="project-url">Read the survey and inspect the data</span>
     </a>
   </section>
 
-  <section>
+  <section id="writing">
     <h2>Writing</h2>
     <a class="project" href="https://www.linkedin.com/pulse/extra-record-id-create-before-signing-off-erp-andrey-karazhev-1e7pf">
       <h3>The extra record I'd create before signing off an ERP migration</h3>
-      <p>Four events survived the test migration. A fifth, entered from the planner’s usual screen, was missing from the card. I describe the check that caught it.</p>
-      <span class="project-url">Read the article on LinkedIn</span>
-    </a>
-    <a class="project" href="https://dev.to/akarazhev/stripe-reconciliation-carrying-september-into-october-2743">
-      <h3>Stripe reconciliation: carrying September into October</h3>
-      <p>The same shop a month later: what is still open on 31 October comes from September&rsquo;s unfixed errors, a refund at a new rate and a dispute won.</p>
-      <span class="project-url">dev.to/akarazhev</span>
-    </a>
-    <a class="project" href="https://dev.to/akarazhev/why-stripe-payouts-dont-match-your-books-3aoa">
-      <h3>Why Stripe payouts don&rsquo;t match your books</h3>
-      <p>A made-up Stripe month walked from the ledger to the bank: a &euro;3,496.99 gap, 96% of it one payout that crossed month-end.</p>
-      <span class="project-url">dev.to/akarazhev</span>
+      <p>Four events survived the test migration. A fifth, entered from the planner's usual screen, was missing from the card. I describe the check that caught it.</p>
+      <span class="project-url">Read on LinkedIn</span>
     </a>
     <a class="project" href="https://dev.to/akarazhev/why-a-numaflow-watermark-wouldnt-move-287m">
-      <h3>A watermark that wouldn&rsquo;t move</h3>
-      <p>I followed a clean-up condition through the Numaflow code and wrote a test to find out why a watermark stopped moving.</p>
-      <span class="project-url">dev.to/akarazhev</span>
+      <h3>Why a Numaflow watermark wouldn't move</h3>
+      <p>I sent 360 messages to find out why a 60-second timeout never expired.</p>
+      <span class="project-url">Read on DEV</span>
+    </a>
+    <a class="project" href="https://dev.to/akarazhev/why-stripe-payouts-dont-match-your-books-3aoa">
+      <h3>Why Stripe payouts don't match your books</h3>
+      <p>I followed one month of sales from a fictional shop's books to the bank. One deposit explained most of the gap. It took 17 more entries to explain the remaining €149.21.</p>
+      <span class="project-url">Read on DEV</span>
+    </a>
+    <a class="project" href="https://dev.to/akarazhev/stripe-reconciliation-carrying-september-into-october-2743">
+      <h3>Stripe reconciliation across two months</h3>
+      <p>The customer got a full refund in dollars. I checked why the amounts in euros still differed by €6.59.</p>
+      <span class="project-url">Read on DEV</span>
     </a>
   </section>
 
